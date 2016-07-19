@@ -1,4 +1,4 @@
-- Added inclination/PA/azimuth to image parameters (#63) -- to be merged
+ - Added inclination/PA/azimuth to image parameters (#63) -- to be merged
  - Separate the user-settable input parameters from others (#77)
  - Allowed LTE as an initial solution (#82)
  - Added a macro to control the number of grid smoothing iterations (#84) -- internal change?
