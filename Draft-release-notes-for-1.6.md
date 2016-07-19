@@ -1,0 +1,17 @@
+- Added inclination/PA/azimuth to image parameters (#63) -- to be merged
+ - Separate the user-settable input parameters from others (#77)
+ - Allowed LTE as an initial solution (#82)
+ - Added a macro to control the number of grid smoothing iterations (#84) -- internal change?
+ - Added an optional user function to define the gridding (#103)
+ - Interpolate collision coefficients on-the-fly (#135)
+ - Allowed better user control of density/dust calculations (#128) -- to be merged
+ - Implemented a new optional ray-tracing algorithm (#145) -- to be merged
+ - Fixed an incorrect calculation of dust density for multiple collision partners (#58)
+ - Fixed issues with the line polarization (#68, #94)
+ - Fixed a convergence issue when the density is too low (#85)
+ - Fixed an issue when the only collision partner is not H2 (#86)
+ - Fixed a velocity inversion (#88, #98)
+ - Fixed an X-axis inversion in images (#97)
+ - Fixed issues with line blending and multiple species (#99, #114, #115, #129)
+ - Other minor bug fixes (#69, #74, #104, #106, #110, #111, #113, #121, #122, #123, #126, #127, #130, #131, #136, #137, #138)
+ 
