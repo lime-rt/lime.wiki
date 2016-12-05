@@ -1,5 +1,3 @@
-## Draft release notes for 1.7
-
   - Added facility to read and write the entire grid to FITS file at 4 stages during task execution. (#92)
 
   - A complete new (fast, flexible) gridding algorithm was added, controlled by a new user parameter par.samplingAlgorithm. (#93)
